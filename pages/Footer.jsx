@@ -6,7 +6,7 @@ function Footer() {
       <div className="footer-grid">
         <div>
           <a href="#home" className="logo">
-            Thinesh<span className="dot">.</span>
+            Thinesh Thina<span className="dot">.</span>
           </a>
           <p>
             Full Stack Developer building responsive, scalable web
